@@ -8,163 +8,145 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="sidebar"> <!-- Sidebar -->
+<!-- Sidebar -->
+<aside>
     <div class="logo"><!-- Logo and Website Name -->
         <img src="17.png">
         <h2>Student Portal</h2>
     </div>
-    <div><!-- Navigation Links -->
-        <a href="#" class="active">Dashboard</a><!--shows current page-->
-        <a href="#"><img src="12.png"> Assignments</a><!--navigation link for assignments page-->
-        <a href="#"><img src="11.png"> Courses</a><!--navigation link for courses page-->
-        <a href="#"><img src="10.png"> Progress</a><!--navigation link for progress page-->
-        <a href="#"><img src="09.png"> Profile</a><!--navigation link for profile page-->
-        <a href="#" class="logout"><img src="08.png"> Logout</a>
-    </div>
-</div>
 
-    <main class="main"><!-- Main Content -->
-        <header class="topbar"><!-- Top Navigation Bar -->
+    <nav><!-- Navigation Links -->
+        <a href="#" class="active">Dashboard</a><!--shows current page-->
+        <a href="#"><img src="12.png"> Assignments</a>
+        <a href="#"><img src="11.png"> Courses</a>
+        <a href="#"><img src="10.png"> Progress</a>
+        <a href="#"><img src="09.png"> Profile</a>
+    </nav>
+    <a href="#" class="logout"><img src="08.png"> Logout</a>
+</aside>
+
+    <main><!-- Main Content -->
+        <header><!-- Top Navigation Bar -->
             <h2>Dashboard</h2>
-            <div><!-- User Profile -->
-                <img src="16.png">
-                <img src="15.png">
-                Prathmesh
+            <div class="user"><!-- User Profile -->
+                <img src="16.png" class="bell">
+                <img src="15.png" class="avatar">
+                <span>Harshita</span>
             </div>
         </header>
+
         <!-- Welcome Banner -->
         <section class="banner"><!-- it groups related content together and class identifies banner for css styling-->
             <div>
-                <h1>Welcome Back, Prathmesh!</h1>
+                <h1>Welcome Back, Harshita!</h1>
                 <p>Continue your learning journey and complete your pending assignments</p>
             </div>
             <img src="18.png">
         </section>
+
         <!-- Statistics Cards -->
         <section class="stats"><!--Creates a section for all four statistics cards-->
-            <div class="stat c1"><!-- Courses Card -->
-                <span><img src="04.png"></span><!--span groups the icon-->
+            <div class="stat purple"><!-- Courses Card -->
+                <img src="04.png">
                 <div>
                     <b>3</b>
-                    <small>Courses</small>
+                    <p>Courses</p>
                 </div>
             </div>
-            <div class="stat c2"><!-- Assignments Card -->
-                <span><img src="03.png"></span><!--span groups the icon-->
+            <div class="stat green"><!-- Assignments Card -->
+                <img src="03.png">
                 <div>
                     <b>12</b>
-                    <small>Assignments</small>
+                    <p>Assignments</p>
                 </div>
             </div>
-            <div class="stat c3"><!-- Progress Card -->
-                <span><img src="02.png"></span><!--span groups the icon-->
+            <div class="stat amber"><!-- Progress Card -->
+                <img src="02.png">
                 <div>
                     <b>78%</b>
-                    <small>Progress</small>
+                    <p>Progress</p>
                 </div>
             </div>
-            <div class="stat c4"><!-- Due Assignments Card -->
-                <span><img src="01.png"></span><!--span groups the icon-->
+            <div class="stat rose"><!-- Due Assignments Card -->
+                <img src="01.png">
                 <div>
                     <b>5</b>
-                    <small>Due This Week</small>
+                    <p>Due This Week</p>
                 </div>
             </div>
         </section>
+
         <!-- Courses and Assignments Section -->
         <section class="grid"><!--creates section containing two main boxes-->
-            <div class="box"><!-- Your Courses -->
+            <div class="card"><!-- Your Courses -->
                 <h3>Your Courses</h3>
-                <!--Web Development-->
-                <div class="row"><!--Creates a row for the first assignment-->
-                    <div class="info"><!--Groups the assignment icon and its details-->
-                        <span class="ico"><img src="07.png"></span><!--ico is used to style icon containers-->
-                        <div>
-                            <b>Web Development</b>
-                            <small>HTML, CSS, JavaScript</small>
-                        </div>
-                    </div>
-                <!-- Course Progress -->
-                <div class="prog">
-                    <small>80%</small>
-                    <div class="bar">
-                        <i style="width:80%"></i>
-                    </div>
-                    </div>
-                </div>
-                <!-- Python Programming -->
                 <div class="row">
-                    <div class="info">
-                        <span class="ico"><img src="06.png"></span><!--ico is used to style icon containers-->
-                        <div>
-                            <b>Python Programming</b>
-                            <small>Basics to Advanced</small>
-                        </div>
+                    <img src="07.png">
+                    <div>
+                        <h4>Web Development</h4>
+                        <p>HTML, CSS, JavaScript</p>
                     </div>
-                <!-- Course Progress -->
-                <div class="prog">
-                    <small>70%</small>
-                        <div class="bar">
-                            <i style="width:70%"></i>
-                        </div>
-                    </div>
+                <div class="bar">
+                    <span>80%</span>
+                    <div style="--w: 80%"></div>
                 </div>
-                <!-- Database Systems -->
+                </div>
                 <div class="row">
-                    <div class="info">
-                        <span class="ico"><img src="05.png"></span><!--ico is used to style icon containers-->
-                        <div>
-                            <b>Database Systems</b>
-                            <small>SQL, Normalization, Queries</small>
-                        </div>
+                    <img src="06.png">
+                    <div>
+                        <h4>Python Programming</h4>
+                        <p>Basics to Advanced</p>
                     </div>
-                <!-- Course Progress -->
-                <div class="prog">
-                    <small>85%</small>
-                        <div class="bar">
-                            <i style="width:85%"></i>
+                <div class="bar">
+                    <span>70%</span>
+                        <div style="--w: 70%"></div>
+                </div>
+                </div>
+                <div class="row">
+                    <img src="05.png">
+                    <div>
+                        <h4>Database Systems</h4>
+                        <p>SQL, Normalization, Queries</p>
+                    </div>
+                <div class="bar">
+                    <span>85%</span>
+                        <div style="--w: 85%">
                         </div>
                     </div>
                 </div>
             </div>
-            <!-- Upcoming Assignments -->
-            <div class="box">
+
+            <div class="card">
                 <h3>Upcoming Assignments</h3>
-                <!-- First Assignment -->
                 <div class="row">
-                    <div class="info">
-                        <span class="ico"><img src="14.png"></span><!--ico is used to style icon containers-->
+                    <img src="14.png"></span>
                         <div>
-                            <b>Create a Responsive Landing Page</b>
-                            <small>Due: 20 Nov 2026</small>
+                            <h4>Create a Responsive Landing Page</h4>
+                            <p>Due: 20 Nov 2026</p>
                         </div>
-                    </div>
-                    <span class="badge">Pending</span>
+                <span class="badge">Pending</span>
                 </div>
-                <!-- Second Assignment -->
                 <div class="row">
-                    <div class="info">
-                        <span class="ico"><img src="14.png"></span><!--ico is used to style icon containers-->
+                    <img src="14.png"></span>
                         <div>
-                            <b>Array Problem Set</b>
-                            <small>Due: 22 Nov 2026</small>
+                            <h4>Array Problem Set</h4>
+                            <p>Due: 22 Nov 2026</p>
                         </div>
-                    </div>
-                    <span class="badge">Pending</span>
+                <span class="badge">Pending</span>
                 </div>
-                <!-- Third Assignment -->
                 <div class="row">
-                    <div class="info">
-                        <span class="ico"><img src="14.png"></span>
+                    <img src="14.png">
                         <div>
-                            <b>DBMS SQL Queries</b>
-                            <small>Due: 25 Nov 2026</small>
+                            <h4>DBMS SQL Queries</h4>
+                            <p>Due: 25 Nov 2026</p>
                         </div>
-                    </div>
-                    <span class="badge">Pending</span>
+                <span class="badge">Pending</span>
                 </div>
             </div>
+
         </section>
+
     </main>
+
 </body>
 </html>
